@@ -1,8 +1,10 @@
 **SauceDemo – Manual Testing Project**
+
 **Project Structure**
 TestPlan.pfd
 Testcases.xlsx ->Testcases.xlsx,Invali_report.xlsx,RTM.xlsx
 Test_Summary
+
 **Project Overview**
 This project focuses on manual testing of the SauceDemo E-Commerce Web Application. The main objective is to understand the application's functionality, identify defects, validate different user workflows, and prepare software testing documentation.
 I performed manual testing using test cases and documented the execution results, defects, and requirement traceability.
